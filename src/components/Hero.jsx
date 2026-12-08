@@ -5,7 +5,7 @@ function Hero() {
   return (
     <section
       id="topo"
-      className="flex justify-between items-start mx-auto max-w-340 mt-32 font-mono"
+      className="flex justify-between items-start mx-auto max-w-340 h-[80vh] mt-35 font-mono"
     >
       <div className="min-w-0 flex-1 basis-120">
         <div className="flex justify-between items-center">
