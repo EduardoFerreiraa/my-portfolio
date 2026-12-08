@@ -25,9 +25,10 @@ function Hero() {
             </h1>
             <div className="w-14 h-25 bg-[#4ade80] animate-blink"></div>
           </div>
-          <p className="mt-10 max-w-125 text-[17px]">
-            Desenvolvedor Full Stack em formação. Transformo problemas do dia a
-            dia em sistemas web: estoque, finanças, gestão de clientes.
+          <p className="mt-10 max-w-140 leading-8 text-[20px] font-sans">
+            Desenvolvedor Full Stack em formação. Construo soluções web
+            completas, unindo interfaces modernas e backends robustos para
+            resolver problemas reais.
           </p>
 
           <div className="flex items-center mt-8 gap-3">
