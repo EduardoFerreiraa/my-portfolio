@@ -1,0 +1,36 @@
+function Header() {
+  const nav = "text-[#8b97a8] transition-all duration-150 hover:text-white";
+  const contato =
+    "text-[#4ade80] transition-all duration-150 hover:text-[#00ff5e]";
+
+  return (
+    <header className="z-10 border-b border-[#191e26] bg-[#06090B] p-6">
+      <div className="flex justify-between items-center max-w-310 mx-auto">
+        <a href="#topo" className="text-white text-[18px] font-bold lowercase">
+          <span className="text-[#4ade80]">&gt;_ </span>Eduardo.dev
+        </a>
+        <nav>
+          <ul className="flex items-center gap-10">
+            <a href="#sobre" className={nav}>
+              sobre
+            </a>
+            <a href="#skills" className={nav}>
+              skillks
+            </a>
+            <a href="#projetos" className={nav}>
+              projetos
+            </a>
+            <a href="#formacao" className={nav}>
+              formação
+            </a>
+            <a href="#contato" className={contato}>
+              contato
+            </a>
+          </ul>
+        </nav>
+      </div>
+    </header>
+  );
+}
+
+export default Header;
