@@ -3,7 +3,7 @@ function Skills() {
     "text-sm border border-[#1f2630] bg-[#0a0d12] text-center font-mono rounded-xl px-2.5 py-2";
 
   return (
-    <section className="w-full border-b border-[#222b38]">
+    <section id="skills" className="w-full border-b border-[#222b38]">
       <div className="mt-30 mb-30 max-w-340 mx-auto">
         <p className="text-[#4ade80] font-mono">// 02 skills</p>
         <p className="mt-2 text-[#aab5c5] font-mono">
