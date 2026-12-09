@@ -1,6 +1,6 @@
 function Sobre() {
   return (
-    <section className="w-full border-t border-b border-[#222b38]/40 bg-[#0a0d12]/40">
+    <section id="sobre" className="w-full border-t border-b border-[#222b38]/40 bg-[#0a0d12]/40">
       <div className="mt-30 mb-25 max-w-340 mx-auto">
         <div className="flex items-starta justify-around gap-10">
           <div className="flex flex-col items-start gap-5">
