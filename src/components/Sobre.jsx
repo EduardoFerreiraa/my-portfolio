@@ -4,7 +4,7 @@ function Sobre() {
       <div className="mt-30 mb-25 max-w-340 mx-auto">
         <div className="flex items-starta justify-around gap-10">
           <div className="flex flex-col items-start gap-5">
-            <p className="text-[#4ade80] font-mono">// 01 sobre</p>
+            <p className="mt-6 text-[#4ade80] font-mono">// 01 sobre</p>
             <h1 className="text-5xl leading-14 font-mono font-black">
               Aprendo construindo coisas que as pessoas realmente usam.
             </h1>
