@@ -15,7 +15,7 @@ function Header() {
               sobre
             </a>
             <a href="#skills" className={nav}>
-              skillks
+              skills
             </a>
             <a href="#projetos" className={nav}>
               projetos
