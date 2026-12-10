@@ -30,6 +30,11 @@ body {
   color: #d6dde8;
 }
 
+th,
+td {
+  padding: 10px;
+}
+
 @import "tailwindcss";
 
 @theme {
