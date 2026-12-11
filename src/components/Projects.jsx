@@ -7,11 +7,11 @@ function Projects() {
       <div className="mt-30 mb-25 max-w-340 mx-auto">
         <div>
           <p className="text-[#4ade80] font-mono">// 03 projetos</p>
-          <p className="mt-4 font-mono">
+          <p className="mt-2 font-mono">
             <span className="text-[#4ade80]">$</span> ls -la ./projetos
           </p>
         </div>
-        <div className="cursor-pointer mt-10 w-full border border-[#1f2630] bg-[#0d1117] rounded-2xl py-6 px-10 transition-all duration-300 shadow-md shadow-black/50 hover:shadow-2xl hover:shadow-black/60 hover:-translate-y-2">
+        <div className="mt-10 w-full border border-[#1f2630] bg-[#0d1117] rounded-2xl py-6 px-10 transition-all duration-300 shadow-md shadow-black/50 hover:-translate-y-2">
           <div className="flex items-center gap-2">
             <svg
               className="h-3.5 w-3.5 fill-[#fbbf24]"
@@ -152,6 +152,48 @@ function Projects() {
               <figcaption className="pt-2.5 px-2 text-[#8b97a8] font-mono text-sm">
                 prévia ilustrativa da interface
               </figcaption>
+            </div>
+          </div>
+        </div>
+        <div className="grid grid-cols-4 mt-8">
+          <div className="w-100 border border-[#1f2630] bg-[#0d1117] p-6 rounded-2xl transition-all duration-300 shadow-md shadow-black/50 hover:-translate-y-2">
+            <div className="flex items-center justify-between font-mono text-sm mb-5">
+              <p className="text-[#aab5c5]">full stack</p>
+              <p className="text-[#aab5c5]">CRUD</p>
+            </div>
+            <div className="flex flex-col font-mono">
+              <h3 className="text-2xl font-bold">Gestão de Clientes</h3>
+              <p className="mt-4 mb-8 text-[18px] font-sans text-[#aab5c5]">
+                Sistema profissional para cadastrar e acompanhar clientes.
+              </p>
+              <p>
+                <span className="text-[#4ade80] text-sm">+ </span>criar e listar
+              </p>
+              <p>
+                <span className="text-[#4ade80] text-sm">+ </span>atualizar e
+                deletar
+              </p>
+              <div className="text-sm mt-4 flex items-center justify-start gap-3">
+                <p className="text-sm uppercase border border-[#1f2630] text-blue-300 p-2 rounded-xl">
+                  Html5
+                </p>
+                <p className="text-sm uppercase border border-[#1f2630] text-blue-300 p-2 rounded-xl">
+                  Css3
+                </p>
+                <p className="text-sm border border-[#1f2630] text-blue-300 p-2 rounded-xl">
+                  JavaScript
+                </p>
+                <p className="text-sm border border-[#1f2630] text-blue-300 p-2 rounded-xl">
+                  PostgreSQL
+                </p>
+              </div>
+              <a
+                className="mt-4 font-mono text-[#4ade80] hover:underline"
+                href="https://github.com/EduardoFerreiraa/stockflow"
+                target="_blank"
+              >
+                ver código ↗
+              </a>
             </div>
           </div>
         </div>
