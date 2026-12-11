@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import Sobre from "./components/Sobre";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
+import Formacao from "./components/Formacao";
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <Sobre />
       <Skills />
       <Projects />
+      <Formacao />
     </div>
   );
 }
