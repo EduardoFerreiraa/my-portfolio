@@ -1,36 +1,41 @@
 import ListaProjetos from "./ListaProjetos";
 
 function Projects() {
-
   return (
     <section
       id="projetos"
       className="w-full border-t border-b border-[#222b38]/40 bg-[#0a0d12]/40"
     >
-      <div className="mt-30 mb-25 max-w-340 mx-auto">
+      <div className="mt-30 mb-25 max-w-340 mx-auto max-sm:px-6 sm:px-10">
         <div>
-          <p className="text-[#4ade80] font-mono">// 03 projetos</p>
-          <p className="mt-2 font-mono">
+          <p className="text-[#4ade80] font-mono max-sm:text-sm">
+            // 03 projetos
+          </p>
+          <p className="mt-2 font-mono max-sm:text-sm">
             <span className="text-[#4ade80]">$</span> ls -la ./projetos
           </p>
         </div>
-        <div className="mt-10 w-full border border-[#1f2630] bg-[#0d1117] rounded-2xl py-6 px-10 transition-all duration-300 shadow-md shadow-black/50 hover:-translate-y-2">
-          <div className="flex items-center gap-2">
-            <svg
-              className="h-3.5 w-3.5 fill-[#fbbf24]"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z" />
-            </svg>
-            <p>
-              <span className="text-yellow-300">destaque</span> web app
-            </p>
+        <div className="mt-10 w-full border border-[#1f2630] bg-[#0d1117] rounded-2xl py-6 px-10 transition-all duration-300 shadow-md shadow-black/50 hover:-translate-y-2 max-sm:px-4">
+          <div className="flex max-sm:flex-col max-sm:items-start">
+            <div className="flex items-center gap-2">
+              <svg
+                className="h-3.5 w-3.5 fill-[#fbbf24]"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+              <p className="max-sm:text-sm">
+                <span className="text-yellow-300">destaque</span> web app
+              </p>
+            </div>
           </div>
-          <div className="flex items-center justify-between">
-            <div className="mt-4">
-              <h2 className="text-4xl font-mono font-black">StockFlow</h2>
-              <p className="mt-4 text-[18px] text-[#aab5c5] w-130">
+          <div className="flex items-center justify-between max-sm:flex-col max-sm:items-start">
+            <div className="mt-4 max-sm:text-[15px]">
+              <h2 className="text-4xl font-mono font-black max-sm:text-3xl">
+                StockFlow
+              </h2>
+              <p className="mt-4 text-[18px] text-[#aab5c5] w-130 max-sm:text-[16px] max-sm:w-65">
                 Sistema de controle de estoque pensado para o dia a dia: você vê
                 tudo em uma tabela, cadastra produtos rápido e é avisado antes
                 de o estoque acabar.
@@ -62,15 +67,6 @@ function Projects() {
                 <p className="text-sm border border-[#1f2630] text-blue-300 p-2 rounded-xl">
                   React
                 </p>
-                <p className="text-sm border border-[#1f2630] text-blue-300 p-2 rounded-xl">
-                  Tailwind CSS
-                </p>
-                <p className="text-sm border border-[#1f2630] text-blue-300 p-2 rounded-xl">
-                  Express
-                </p>
-                <p className="text-sm border border-[#1f2630] text-blue-300 p-2 rounded-xl">
-                  Postgre SQL
-                </p>
               </div>
 
               <a
@@ -82,8 +78,8 @@ function Projects() {
               </a>
             </div>
 
-            <div className="w-170 mr-4 mb-10 border border-[#1f2630] bg-[#07090c] rounded-xl p-2">
-              <table className="w-full font-mono">
+            <div className="w-170 mr-4 mb-10 border border-[#1f2630] bg-[#07090c] rounded-xl p-2 max-sm:mt-6 max-sm:w-full">
+              <table className="w-full font-mono max-sm:w-70">
                 <thead className="w-full border-b border-[#1f2630]">
                   <tr>
                     <th
@@ -108,7 +104,7 @@ function Projects() {
                 </thead>
                 <tbody className="w-full text-center text-sm">
                   <tr className="border-b border-[#1f2630]">
-                    <td className="text-left">Produto A</td>
+                    <td className="text-left max-sm:text-[13px]">Produto A</td>
                     <td>48</td>
                     <td className="text-[#4ade80]">
                       <div className="flex items-center justify-end gap-2">
@@ -119,7 +115,7 @@ function Projects() {
                   </tr>
 
                   <tr className="border-b border-[#1f2630]">
-                    <td className="text-left">Produto B</td>
+                    <td className="text-left max-sm:text-[13px]">Produto B</td>
                     <td>12</td>
                     <td className="text-yellow-300">
                       <div className="flex items-center justify-end gap-2">
@@ -130,7 +126,7 @@ function Projects() {
                   </tr>
 
                   <tr className="border-b border-[#1f2630]">
-                    <td className="text-left">Produto C</td>
+                    <td className="text-left max-sm:text-[13px]">Produto C</td>
                     <td>168</td>
                     <td className="text-[#4ade80]">
                       <div className="flex items-center justify-end gap-2">
@@ -141,7 +137,7 @@ function Projects() {
                   </tr>
 
                   <tr className="border-b border-[#1f2630]">
-                    <td className="text-left">Produto D</td>
+                    <td className="text-left max-sm:text-[13px]">Produto D</td>
                     <td>7</td>
                     <td className="text-yellow-300">
                       <div className="flex items-center justify-end gap-2">
@@ -152,7 +148,7 @@ function Projects() {
                   </tr>
                 </tbody>
               </table>
-              <figcaption className="pt-2.5 px-2 text-[#8b97a8] font-mono text-sm">
+              <figcaption className="pt-2.5 px-2 text-[#8b97a8] font-mono text-sm max-sm:text-[13px] max-sm:pt-3 max-sm:pb-2">
                 prévia ilustrativa da interface
               </figcaption>
             </div>

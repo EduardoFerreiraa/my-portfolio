@@ -66,7 +66,7 @@ const meusProjetos = [
 
 function ListaProjetos() {
   return (
-    <div className="grid grid-cols-3 mt-8 gap-6">
+    <div className="grid grid-cols-3 mt-8 gap-6 max-sm:grid-cols-1">
       {meusProjetos.map((projeto) => (
         <Cards_projects
           key={projeto.id}

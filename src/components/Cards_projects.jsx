@@ -25,15 +25,15 @@ function Cards_projects({
       </div>
       <div className="flex flex-col font-mono">
         <h3 className="text-2xl font-bold">{title}</h3>
-        <p className="mt-4 mb-8 text-[18px] font-sans text-[#aab5c5]">
+        <p className="mt-4 mb-8 text-[18px] font-sans text-[#aab5c5] max-sm:text-[15px]">
           {description}
         </p>
         <p>
-          <span className="text-[#4ade80] text-sm">+ </span>
+          <span className="text-[#4ade80] text-sm max-sm:text-[12px]">+ </span>
           {detail1}
         </p>
         <p>
-          <span className="text-[#4ade80] text-sm">+ </span>
+          <span className="text-[#4ade80] text-sm max-sm:text-[12px]">+ </span>
           {detail2}
         </p>
         <div className="text-sm mt-4 flex items-center justify-start gap-3">
@@ -45,9 +45,6 @@ function Cards_projects({
           </p>
           <p className="text-sm border border-[#1f2630] text-blue-300 p-2 rounded-xl">
             JavaScript
-          </p>
-          <p className="text-sm border border-[#1f2630] text-blue-300 p-2 rounded-xl">
-            PostgreSQL
           </p>
         </div>
         <a
