@@ -6,6 +6,7 @@ import Projects from "./components/Projects";
 import Formacao from "./components/Formacao";
 import Work from "./components/Work";
 import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
       <Formacao />
       <Work />
       <Contact />
+      <Footer />
     </div>
   );
 }
