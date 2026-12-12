@@ -9,7 +9,7 @@ function Formacao() {
               <span className="text-[#4ade80]">$ </span>git log --oneline
             </p>
           </div>
-          <div className="flex flex-col gap-4 max-sm:mt-10">
+          <div className="flex flex-col gap-4 max-sm:mt-10 max-sm:w-full">
             <div className="flex items-center justify-between border border-[#1f2630] bg-[#0d1117] font-mono p-5 rounded-xl max-sm:flex-col max-sm:gap-4 max-sm:items-start">
               <p className="font-black">
                 <span className="text-yellow-500 max-sm:text-sm">7b2d04a</span>{" "}
