@@ -4,6 +4,7 @@ import Sobre from "./components/Sobre";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Formacao from "./components/Formacao";
+import Work from "./components/Work";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <Skills />
       <Projects />
       <Formacao />
+      <Work />
     </div>
   );
 }
