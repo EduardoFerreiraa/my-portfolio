@@ -22,7 +22,7 @@ function Hero() {
           </p>
 
           <div className="flex items-end mt-6">
-            <h1 className="text-8xl text-white font-black w-116.25 max-sm:w-60">
+            <h1 className="text-8xl text-white font-black w-116.25 max-sm:w-60 max-sm:text-5xl">
               Eduardo Ferreira
             </h1>
             <div className="w-14 h-25 bg-[#4ade80] animate-blink max-sm:w-6 max-sm:h-12"></div>
