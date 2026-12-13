@@ -4,7 +4,7 @@ function Skills() {
 
   return (
     <section id="skills" className="w-full border-b border-[#222b38]">
-      <div className="mt-30 mb-30 max-w-340 mx-auto max-sm:px-6 sm:px-10">
+      <div className="mt-30 mb-30 max-w-360 mx-auto max-sm:px-6 sm:px-10">
         <p className="text-[#4ade80] font-mono max-sm:text-sm">// 02 skills</p>
         <p className="mt-2 text-[#aab5c5] font-mono max-sm:text-sm">
           <span className="text-[#4ade80]">$</span> cat skills.json
