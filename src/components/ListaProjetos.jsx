@@ -53,6 +53,7 @@ function ListaProjetos() {
           techs={projeto.techs}
           link={projeto.link}
           nameLink={projeto.nameLink}
+          dashed={projeto.dashed}
         />
       ))}
     </div>
