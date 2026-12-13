@@ -9,7 +9,7 @@ function Cards_projects({
   link,
   nameLink,
 }) {
-  const isPortfolio = id === 6;
+  const isPortfolio = id === 3;
 
   return (
     <div
