@@ -6,7 +6,7 @@ function Projects() {
       id="projetos"
       className="w-full border-t border-b border-[#222b38]/40 bg-[#0a0d12]/40"
     >
-      <div className="mt-30 mb-25 max-w-340 mx-auto max-sm:px-6 sm:px-10">
+      <div className="mt-30 mb-25 max-w-360 mx-auto max-sm:px-6 sm:px-10">
         <div>
           <p className="text-[#4ade80] font-mono max-sm:text-sm">
             // 03 projetos
