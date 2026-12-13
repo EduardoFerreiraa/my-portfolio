@@ -9,58 +9,31 @@ const meusProjetos = [
     description: "Sistema profissional para cadastrar e acompanhar clientes.",
     detail1: "criar e listar",
     detail2: "atualizar e deletar",
+    techs: ["HTML5", "CSS3", "JavaScript", "PostgreSQL", "Express"],
+    link: "https://github.com/EduardoFerreiraa/sistema-gestao-clientes",
     nameLink: "ver código ↗",
   },
   {
     id: 2,
-    system: "React",
-    category: "dashboard",
-    title: "Gestão Financeira",
+    system: "Full Stack",
+    category: "em breve...",
+    title: "Agendamento de horários",
     description:
-      "Sistema de gestão financeira feito com React, começando pelo design das telas.",
-    detail1: "interface em componentes",
-    detail2: "telas claras e objetivas",
+      "Sistema de agendamento online com login, escolha de horários livres e cancelamento.",
+    detail1: "login e cadastro de usuários",
+    detail2: "horários sem conflito",
+    techs: ["React", "Tailwind", "JavaScript", "Express", "Node.js"],
     nameLink: "ver código ↗",
   },
   {
     id: 3,
-    system: "full stack",
-    category: "CRUD",
-    title: "Gestão de Clientes",
-    description: "Sistema profissional para cadastrar e acompanhar clientes.",
-    detail1: "criar e listar",
-    detail2: "atualizar e deletar",
-    nameLink: "ver código ↗",
-  },
-  {
-    id: 4,
-    system: "Full Stack",
-    category: "em breve...",
-    title: "Gestão Financeira",
-    description: "Sistema profissional para cadastrar e acompanhar clientes.",
-    detail1: "criar e listar",
-    detail2: "atualizar e deletar",
-    nameLink: "ver código ↗",
-  },
-  {
-    id: 5,
-    system: "Full Stack",
-    category: "em breve...",
-    title: "Gestão Financeira",
-    description: "Sistema profissional para cadastrar e acompanhar clientes.",
-    detail1: "criar e listar",
-    detail2: "atualizar e deletar",
-    nameLink: "ver código ↗",
-  },
-  {
-    id: 6,
     system: "mais",
     title: "Portfólio anterior",
     description: "Confira também a versão anterior do meu portfólio.",
-    detail1: "criar e listar",
-    detail2: "atualizar e deletar",
     link: "https://eduardoferreiraa.github.io/eduardo-portfolio/src/pages/index.html",
     nameLink: "Abrir ↗",
+    techs: ["HTML5", "CSS3"],
+    dashed: true,
   },
 ];
 
@@ -77,6 +50,7 @@ function ListaProjetos() {
           description={projeto.description}
           detail1={projeto.detail1}
           detail2={projeto.detail2}
+          techs={projeto.techs}
           link={projeto.link}
           nameLink={projeto.nameLink}
         />

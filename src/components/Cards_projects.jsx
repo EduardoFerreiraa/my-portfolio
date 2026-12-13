@@ -1,21 +1,22 @@
+import Tools from "./Tools";
+
 function Cards_projects({
-  id,
   system,
   category,
   title,
   description,
   detail1,
   detail2,
+  techs = [],
   link,
   nameLink,
+  dashed = false,
 }) {
-  const isPortfolio = id === 6;
-
   return (
     <div
       className={`w-full border p-6 rounded-2xl transition-all duration-300 shadow-md shadow-black/50 hover:-translate-y-2 ${
-        isPortfolio
-          ? "border-3 border-dotted border-[#1f2630] bg-[#0d1117]/0"
+        dashed
+          ? "border-2 border-dotted border-[#1f2630] bg-[#0d1117]/0"
           : "border-[#1f2630] bg-[#0d1117]"
       }`}
     >
@@ -28,25 +29,36 @@ function Cards_projects({
         <p className="mt-4 mb-8 text-[18px] font-sans text-[#aab5c5] max-sm:text-[15px]">
           {description}
         </p>
-        <p>
-          <span className="text-[#4ade80] text-sm max-sm:text-[12px]">+ </span>
-          {detail1}
-        </p>
-        <p>
-          <span className="text-[#4ade80] text-sm max-sm:text-[12px]">+ </span>
-          {detail2}
-        </p>
-        <div className="text-sm mt-4 flex items-center justify-start gap-3">
-          <p className="text-sm uppercase border border-[#1f2630] text-blue-300 p-2 rounded-xl">
-            Html5
+
+        {detail1 && (
+          <p>
+            <span className="text-[#4ade80] text-sm max-sm:text-[12px]">
+              +{" "}
+            </span>
+            {detail1}
           </p>
-          <p className="text-sm uppercase border border-[#1f2630] text-blue-300 p-2 rounded-xl">
-            Css3
+        )}
+
+        {detail2 && (
+          <p>
+            <span className="text-[#4ade80] text-sm max-sm:text-[12px]">
+              +{" "}
+            </span>
+            {detail2}
           </p>
-          <p className="text-sm border border-[#1f2630] text-blue-300 p-2 rounded-xl">
-            JavaScript
-          </p>
-        </div>
+        )}
+
+        <Tools linguagens={techs} />
+
+        {link && (
+          <a
+            className="mt-4 w-30 cursor-pointer font-mono text-[#4ade80] hover:underline"
+            href={link}
+            target="_blank"
+            rel="noreferrer"
+          ></a>
+        )}
+
         <a
           className="cursor-pointer w-30 mt-4 font-mono text-[#4ade80] hover:underline"
           href={link}

@@ -148,9 +148,11 @@ function Projects() {
                   </tr>
                 </tbody>
               </table>
-              <figcaption className="pt-2.5 px-2 text-[#8b97a8] font-mono text-sm max-sm:text-[13px] max-sm:pt-3 max-sm:pb-2">
-                prévia ilustrativa da interface
-              </figcaption>
+              <figure>
+                <figcaption className="pt-2.5 px-2 text-[#8b97a8] font-mono text-sm max-sm:text-[13px] max-sm:pt-3 max-sm:pb-2">
+                  prévia ilustrativa da interface
+                </figcaption>
+              </figure>
             </div>
           </div>
         </div>
