@@ -1,10 +1,15 @@
 function Sobre() {
   return (
-    <section id="sobre" className="w-full border-t border-b border-[#222b38]/40 bg-[#0a0d12]/40">
+    <section
+      id="sobre"
+      className="w-full border-t border-b border-[#222b38]/40 bg-[#0a0d12]/40"
+    >
       <div className="mt-30 mb-25 max-w-360 mx-auto max-sm:px-6 sm:px-10">
         <div className="flex items-start justify-around gap-10 max-sm:flex-col">
           <div className="flex flex-col items-start gap-5">
-            <p className="mt-6 text-[#4ade80] font-mono max-sm:text-sm">// 01 sobre</p>
+            <p className="mt-6 text-[#4ade80] font-mono max-sm:text-sm">
+              // 01 sobre
+            </p>
             <h1 className="text-5xl leading-14 font-mono font-black max-sm:text-[1.7rem] max-sm:leading-8">
               Aprendo construindo coisas que as pessoas realmente usam.
             </h1>
