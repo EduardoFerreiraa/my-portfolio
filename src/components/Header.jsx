@@ -5,7 +5,7 @@ function Header() {
 
   return (
     <header className="sticky top-0 right-0 left-0 z-10 border-b border-[#191e26] bg-[#06090B]/80 p-6 backdrop-blur-md">
-      <div className="flex justify-between items-center max-w-340 mx-auto font-mono max-sm:flex-col max-sm:gap-6">
+      <div className="flex justify-between items-center max-w-360 mx-auto font-mono max-sm:flex-col max-sm:gap-6 max-sm:px-6 sm:px-10">
         <a href="#topo" className="text-white text-[18px] font-bold lowercase">
           <span className="text-[#4ade80]">&gt;_ </span>Eduardo.dev
         </a>
