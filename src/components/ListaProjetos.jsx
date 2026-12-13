@@ -9,6 +9,7 @@ const meusProjetos = [
     description: "Sistema profissional para cadastrar e acompanhar clientes.",
     detail1: "criar e listar",
     detail2: "atualizar e deletar",
+    techs: ["HTML5", "CSS3", "JavaScript", "PostgreSQL", "Express"],
     link: "https://github.com/EduardoFerreiraa/sistema-gestao-clientes",
     nameLink: "ver código ↗",
   },
@@ -21,6 +22,7 @@ const meusProjetos = [
       "Sistema de agendamento online com login, escolha de horários livres e cancelamento.",
     detail1: "login e cadastro de usuários",
     detail2: "horários sem conflito",
+    techs: ["React", "Tailwind", "JavaScript", "Express", "Node.js"],
     nameLink: "ver código ↗",
   },
   {
@@ -28,10 +30,10 @@ const meusProjetos = [
     system: "mais",
     title: "Portfólio anterior",
     description: "Confira também a versão anterior do meu portfólio.",
-    detail1: "criar e listar",
-    detail2: "atualizar e deletar",
     link: "https://eduardoferreiraa.github.io/eduardo-portfolio/src/pages/index.html",
     nameLink: "Abrir ↗",
+    techs: ["HTML5", "CSS3"],
+    dashed: true,
   },
 ];
 
@@ -48,8 +50,10 @@ function ListaProjetos() {
           description={projeto.description}
           detail1={projeto.detail1}
           detail2={projeto.detail2}
+          techs={projeto.techs}
           link={projeto.link}
           nameLink={projeto.nameLink}
+          dashed={projeto.dashed}
         />
       ))}
     </div>
