@@ -5,11 +5,11 @@ const abas = {
     comando: "cat sobre.md",
     linhas: [
       ["nome", "Eduardo Ferreira"],
-      ["cargo", "Desenvolvedor Full Stack Jr."],
+      ["cargo", "Desenvolvedor Full Stack em formação"],
       ["local", "Uberlândia, MG"],
       ["formacao", "ADS · UNICESUMAR (cursando)"],
-      ["foco", "React, Node.js e PostgreSQL"],
-      ["status", "aberto a oportunidades"],
+      ["foco", "React (em estudo), Node.js e Express"],
+      ["status", "Aberto a oportunidades"],
     ],
   },
   skills: {
