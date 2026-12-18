@@ -1,12 +1,28 @@
+import { useState, useEffect } from "react";
+
 function Header() {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 15);
+    onScroll();
+    window.addEventListener("scroll", onScroll);
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   const nav =
     "text-[#8b97a8] transition-all duration-150 hover:text-white max-sm:text-sm";
   const contato =
     "text-[#4ade80] transition-all duration-150 hover:text-[#00ff5e] max-sm:text-sm";
 
   return (
-    <header className="sticky top-0 right-0 left-0 z-10 border-b border-[#191e26] bg-[#06090B]/80 p-6 backdrop-blur-md">
-      <div className="flex justify-between items-center max-w-360 mx-auto font-mono max-sm:flex-col max-sm:gap-6 sm:px-10">
+    <header className="sticky top-0 z-10 overflow-hidden p-6">
+      <div
+        className={`absolute inset-0 border-b border-[#191e26] bg-[#06090B]/80 backdrop-blur-md transition-transform duration-500 ease-out ${
+          scrolled ? "translate-y-0" : "-translate-y-full"
+        }`}
+      />
+      <div className="relative flex justify-between items-center max-w-360 mx-auto font-mono max-sm:flex-col max-sm:gap-6 sm:px-10">
         <a
           href="#topo"
           className="text-white text-[18px] font-bold lowercase max-sm:text-[16px]"
