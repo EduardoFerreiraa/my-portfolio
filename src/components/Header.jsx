@@ -10,10 +10,11 @@ function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const nav =
-    "text-[#8b97a8] transition-all duration-150 hover:text-white max-sm:text-sm";
-  const contato =
-    "text-[#4ade80] transition-all duration-150 hover:text-[#00ff5e] max-sm:text-sm";
+  const sublinhado =
+    "relative after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-[#4ade80] after:transition-transform after:duration-300 hover:after:scale-x-100";
+
+  const nav = `${sublinhado} text-[#8b97a8] transition-colors duration-150 hover:text-white max-sm:text-sm`;
+  const contato = `${sublinhado} text-[#4ade80] transition-colors duration-150 hover:text-[#00ff5e] max-sm:text-sm`;
 
   return (
     <header className="sticky top-0 z-10 overflow-hidden p-6">
