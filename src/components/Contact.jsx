@@ -9,7 +9,7 @@ function Contact() {
           </p>
         </div>
         <div className="mt-12 font-mono">
-          <h3 className="w-180 text-6xl font-black max-sm:text-[26px] max-sm:w-100">
+          <h3 className="w-full max-w-180 text-6xl font-black max-sm:text-[26px]">
             Vamos construir algo juntos?
           </h3>
           <p className="w-150 text-xl mt-8 text-[#a3afc1] font-sans max-sm:text-[16px] max-sm:w-80">
