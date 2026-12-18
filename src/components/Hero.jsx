@@ -48,7 +48,8 @@ function Hero() {
               github ↗
             </a>
             <a
-              href="#"
+              href="https://www.linkedin.com/in/eduardo-ferreira-011a9435b/"
+              target="_blank"
               className="border border-[#2a3442] p-4 rounded-xl transform-all duration-150 hover:bg-[#4ade80] hover:text-black hover:border-transparent max-sm:p-3"
             >
               linkedin ↗
