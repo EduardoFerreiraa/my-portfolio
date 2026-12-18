@@ -18,9 +18,9 @@ function Contact() {
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-start gap-4">
             <a
-              href="#"
-              className="text-black border bg-[#4ade80] p-4 rounded-xl max-sm:text-sm max-sm:p-3.5"
+              href="https://www.linkedin.com/in/eduardo-ferreira-011a9435b/"
               target="_blank"
+              className="text-black border bg-[#4ade80] p-4 rounded-xl max-sm:text-sm max-sm:p-3.5"
             >
               linkedin ↗
             </a>
