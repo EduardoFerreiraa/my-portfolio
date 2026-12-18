@@ -25,6 +25,10 @@ function Header() {
       <div className="relative flex justify-between items-center max-w-360 mx-auto font-mono max-sm:flex-col max-sm:gap-6 sm:px-10">
         <a
           href="#topo"
+          onClick={(e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
           className="text-white text-[18px] font-bold lowercase max-sm:text-[16px]"
         >
           <span className="text-[#4ade80]">&gt;_ </span>Eduardo.dev
